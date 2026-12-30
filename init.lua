@@ -8,6 +8,9 @@ vim.opt.signcolumn = "yes"
 vim.opt.undofile = true
 vim.opt.clipboard = "unnamedplus"
 
+-- Diagnostic messages appear on CursorHold, which waits this long (default 4000 ms).
+vim.opt.updatetime = 250
+
 -- The terminal tab shows this title instead of a bare "nvim".
 vim.opt.title = true
 vim.opt.titlestring = "nvim - %{fnamemodify(getcwd(), ':t')}"
